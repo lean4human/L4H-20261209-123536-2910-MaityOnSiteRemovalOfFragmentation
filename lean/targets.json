@@ -9,5 +9,35 @@
   "harness_revision": "3c7feca4c5b3db77c2eb837228d8c3240ce17095",
   "repository": "lean4human/L4H-20261209-123536-2910-MaityOnSiteRemovalOfFragmentation",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Do there exist a fixed nearest-neighbor bond density $h$ and a fixed invertible nonunitary one-site matrix $G$ such that, at every open-chain length $L\\ge 2$, the original chain has at least $2^L$ pairwise orthogonal minimal sectors and every minimal sector has dimension at most $2^L$, while the transformed bond $h'=(G\\otimes G)h(G^{-1}\\otimes G^{-1})$ generates the full bond $*$-algebra $\\operatorname{End}_{\\mathbb C}(\\mathcal H_L)$?\n\nRequire the same $h$ and $G$ at every length. On the chain, the similarity $S_L=G^{\\otimes L}$ conjugates each embedded bond $h_j$ to $h'_j$. The original largest-sector fraction is at most $(2/3)^L$, and the transformed chain has a single full-space sector.",
+          "title": "Complete removal of orthogonal fragmentation by an on-site spin-1 similarity",
+          "value": "A uniform construction shows that the orthogonal sector structure of a strongly fragmented spin-1 chain can disappear completely under a similarity that preserves the spectrum at every length."
+        },
+        "zh": {
+          "statement": "是否存在固定的最近邻键项 $h$ 和固定的可逆非酉单点矩阵 $G$，使得对每个长度 $L\\ge 2$ 的开链，原链至少有 $2^L$ 个两两正交的极小扇区，每个极小扇区的维数至多为 $2^L$，而变换后的键项 $h'=(G\\otimes G)h(G^{-1}\\otimes G^{-1})$ 生成的键 $*$ 代数等于全矩阵代数 $\\operatorname{End}_{\\mathbb C}(\\mathcal H_L)$？\n\n同一组 $h$ 和 $G$ 适用于所有链长。链上的相似变换 $S_L=G^{\\otimes L}$ 将各嵌入键项 $h_j$ 共轭为 $h'_j$。原链最大扇区所占比例至多为 $(2/3)^L$，变换后只剩一个占据整个空间的扇区。",
+          "title": "用自旋 1 链的单点相似变换完全去除正交碎裂",
+          "value": "这一统一构造表明，自旋 1 强碎裂链的正交扇区结构可在保持各链长能谱的相似变换下完全消失。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Somnath Maity",
+          "Pramod Padmanabhan",
+          "Vladimir Korepin"
+        ],
+        "locator": "§V, first paragraph, printed and PDF p. 11, from “Can an on-site similarity remove fragmentation altogether”. See §III, Eq. (19), p. 3, for the sector definition and §II, Eq. (2), p. 2, for the open bonds.",
+        "path": "README.md",
+        "prior_credit": "Maity, Padmanabhan and Korepin prove that their square-zero bond family retains frozen sectors after any on-site similarity (§V, pp. 11–12, and Appendix C.2). For the general existence question, TrureTuring records an affirmative construction in D5.S3.Quantum.SpinChains.MaitySimilarity.result at 0bfd2147cbda680ea2e9b4872abf86ad8ca7d1e5.",
+        "revision": "012acd826d641fa3ebf449b158b776ed226d164c",
+        "sha256": "26529020c7eff0a50cb78e406698d2a463aa8d3f4b9cb5386f46cd8ba8a50d56"
+      },
+      "state": "preparing",
+      "target_digest": "5678fb6fd225a83787291fb26fde77ec6f2518e4b5f0e2462fd1b52a0e7413d6"
+    }
+  }
 }
