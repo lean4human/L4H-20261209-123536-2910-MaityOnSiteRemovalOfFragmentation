@@ -1,0 +1,133 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Length two is included, with one oriented bond. Lengths zero and one fall outside the open-chain setup in Section Two.",
+      "clause": "uniform-witnesses",
+      "conclusion": "One original bond and one site similarity must satisfy all four chain conditions at every allowed length.",
+      "definitions": "The bond is one complex matrix on two spin-one sites. The third witness is the two-sided inverse of the site similarity.",
+      "dependencies": "Section Two supplies the repeated bond geometry. Section Five asks for complete removal by a nonunitary on-site similarity.",
+      "hypotheses": "Both inverse identities and failure of the standard unitary identity are required of the selected site matrices.",
+      "nonvacuity": "An existential witness is required and its first length already carries the irreducibility and sector obligations.",
+      "quantifiers": "The existential witnesses for the original bond and the two inverse site matrices precede the universal quantifier over natural chain lengths.",
+      "scope_and_credit": "The paper asks the qualitative existence question. The Trureturing dossier states the uniform quantitative witness formulation.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At length two the full chain word basis has nine elements, matching the ordered two-site basis used by the bond.",
+      "clause": "spin-space",
+      "conclusion": "The one-site, bond and chain spaces have bases of size three, nine and three to the chain length, respectively.",
+      "definitions": "A word is a function from chain positions to the three site labels. Complex chain matrices are endomorphisms of the tensor power.",
+      "dependencies": "Section Two fixes the three-dimensional standard spin space. Section Three uses the same standard inner product in defining the bond algebras.",
+      "hypotheses": "The use of complex matrix conjugate transpose gives the standard spin inner product on both sides of the similarity.",
+      "nonvacuity": "The three-element site alphabet is nonempty and has distinct spin labels at every position of every admitted chain length.",
+      "quantifiers": "Every allowed chain length indexes words over the same three-element alphabet, and every local matrix acts in its fixed standard basis.",
+      "scope_and_credit": "The paper supplies this setting and the fixed dossier uses the same standard inner product for the two bond algebras.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Length two has the edge from the first site to the second, with an empty complementary set of sites. There is no closing edge.",
+      "clause": "open-embeddings",
+      "conclusion": "The entrywise definition acts by the bond on its ordered consecutive sites and by identity on all other sites.",
+      "definitions": "The ordered two-site basis is lexicographic. The embedded matrix entry multiplies the local entry by the identity entry on the remaining word.",
+      "dependencies": "Equation Two places identical densities on sites numbered from one through the penultimate site in the paper.",
+      "hypotheses": "Both endpoints are in the chain and the successor condition forces them to be distinct and increasingly ordered.",
+      "nonvacuity": "Every admitted open length has an adjacent edge, so the associated star algebra has an actual embedded bond generator.",
+      "quantifiers": "For each admitted length and each edge, the first zero-based position has the second position as its immediate successor.",
+      "scope_and_credit": "This is the paper’s open-chain construction, expressed through zero-based indices and the lexicographic bond basis.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The local conjugation already applies to the sole edge at length two and its formula has no chain-length parameter.",
+      "clause": "local-similarity",
+      "conclusion": "The target forms the same local transformed bond as the manuscript, by left multiplication with the site tensor and right multiplication with its inverse.",
+      "definitions": "The bond tensor is the ordered Kronecker product in the two-site basis. The right factor uses the inverse on each site.",
+      "dependencies": "The local conjugation convention follows Section Two C, Equation Seventeen. The frozen manuscript uses this convention in the Section Five existence question.",
+      "hypotheses": "The two inverse identities allow the tensor of the inverse site matrix with itself to implement inverse conjugation.",
+      "nonvacuity": "The conjugating local tensor is invertible and the original witness must satisfy the sector requirements independently.",
+      "quantifiers": "After choosing the fixed original bond and the fixed site matrix with its inverse, the local transformed bond is determined once.",
+      "scope_and_credit": "The paper supplies the on-site similarity construction as a general operation. The dossier records a specific affirmative witness.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The identity at length two is the local two-site relation. At longer lengths the inverse tensors cancel at every complementary site.",
+      "clause": "chain-conjugation",
+      "conclusion": "The length-fold tensor of the site matrix conjugates each original embedded bond to the corresponding transformed embedded bond.",
+      "definitions": "The matrix entry of the length-fold site tensor is the product of the site matrix entries over all chain positions.",
+      "dependencies": "Equation Two defines the embedded bonds. Section Two C writes the chain similarity as the site matrix tensor power.",
+      "hypotheses": "The site inverse is the selected two-sided inverse and the bond acts as identity away from its ordered endpoints.",
+      "nonvacuity": "At least one edge exists throughout the specified length domain, and the witnesses are shared by all such identities.",
+      "quantifiers": "The identity is required for every oriented adjacent edge and every natural length at least two after the witnesses have been fixed.",
+      "scope_and_credit": "This obligation formalizes the paper’s chain similarity convention and applies it to the dossier’s general existence witness.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "For length two the algebra is generated by the one embedded bond, its adjoint and the unit. Longer chains include every oriented neighbor pair.",
+      "clause": "bond-star-algebra",
+      "conclusion": "The construction recovers the bond algebra of Equation Nineteen for either the original density or its local transform.",
+      "definitions": "StarAlgebra.adjoin gives the unital complex star subalgebra generated by the embedded bonds with their matrix adjoints.",
+      "dependencies": "Equation Nineteen and its following paragraph specify complex linear combinations of finite products of the generators and the identity.",
+      "hypotheses": "All generators use the fixed standard complex adjoint on the chain word coordinate basis.",
+      "nonvacuity": "There is an embedded generator for every admitted length and the unit is present regardless of the values of the bond entries.",
+      "quantifiers": "At each length the algebra contains the entire range of the adjacent-bond embedding for the selected local density.",
+      "scope_and_credit": "The paper defines the bond algebra. The starred closure in Lean applies this definition to the uniform construction.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Rank-one nonzero reducing projections are already minimal. A zero projection is excluded from the sector predicate.",
+      "clause": "minimal-sectors",
+      "conclusion": "Every nonzero reducing projection contained in a sector projection must equal it, expressing minimality by range inclusion.",
+      "definitions": "Self-adjoint idempotents commuting with the algebra represent orthogonal reducing subspaces. Multiplying a contained projection by the containing projection leaves it fixed.",
+      "dependencies": "The paragraph following Equation Nineteen identifies irreducible sectors as minimal nonzero subspaces preserved along with their orthogonal complements.",
+      "hypotheses": "A sector projector must be nonzero and satisfy the reducing condition for the fixed standard inner product.",
+      "nonvacuity": "A sector represents a genuine nonzero range. For a finite-dimensional nonzero reducing space, dimensions permit a minimal nonzero reducing range.",
+      "quantifiers": "The criterion examines all elements of the star algebra and all nonzero orthogonal reducing projections whose ranges lie inside the candidate sector.",
+      "scope_and_credit": "The paper supplies the sector definition, and the fixed dossier counts and bounds precisely these orthogonal reducing sectors.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At length two the bound requires four nonzero mutually orthogonal sectors in the nine-dimensional chain space.",
+      "clause": "sector-lower-count",
+      "conclusion": "There are at least two to the chain length distinct pairwise orthogonal minimal sectors, since duplicate nonzero idempotents cannot have zero product.",
+      "definitions": "Every family member is a minimal sector projector of the original bond algebra. A zero product for different indices means orthogonal ranges.",
+      "dependencies": "The paper defines minimal orthogonal sectors in Section Three. The Trureturing dossier supplies this explicit count lower bound.",
+      "hypotheses": "Distinct indices are required to give orthogonal projectors, and the minimal-sector predicate excludes zero projectors.",
+      "nonvacuity": "The indexing set is nonempty at every allowed length, so a vacuous pairwise statement cannot satisfy the whole family requirement.",
+      "quantifiers": "For each admitted length there must exist a family indexed by all elements of the finite set of size two to the chain length.",
+      "scope_and_credit": "The count is part of Trureturing’s quantitative form of the authors’ question about removing strong fragmentation.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At length two the largest original sector has dimension at most four out of nine, and the bound decreases as a fraction with length.",
+      "clause": "sector-upper-rank",
+      "conclusion": "Every sector has dimension at most two to the chain length, giving the stated largest-sector fraction after division by the full dimension.",
+      "definitions": "Matrix rank is the dimension of the image of a projector, identified here with the dimension of its sector.",
+      "dependencies": "Section One defines strong fragmentation by the vanishing largest-sector fraction. The dossier gives the explicit rank and fraction bounds.",
+      "hypotheses": "The sole predicate on a tested projector is that it be a minimal nonzero orthogonal reducing projection of the original algebra.",
+      "nonvacuity": "The companion existence clause guarantees original sectors for every admitted length. The ambient complex chain has positive dimension.",
+      "quantifiers": "For every admitted length the dimension bound applies to every minimal sector projector of the original bond algebra.",
+      "scope_and_credit": "The rank bound quantifies the paper’s qualitative strong-fragmentation setting for the fixed Trureturing witness.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The condition includes the full nine-by-nine matrix algebra for length two and all corresponding full matrix algebras for longer open chains.",
+      "clause": "full-transformed-algebra",
+      "conclusion": "The transformed algebra is the full endomorphism algebra and consequently has the whole space as its sole minimal reducing sector.",
+      "definitions": "The top star subalgebra consists of all complex matrices on the full chain space. In finite complex dimension this is equivalent to irreducibility of the unital star action.",
+      "dependencies": "Section Five asks whether the transformed algebra can act irreducibly on the full space. Section Three supplies its defining generators.",
+      "hypotheses": "The chain uses the same standard adjoint after similarity, so the adjoint of each transformed bond is used in generation.",
+      "nonvacuity": "The full chain dimension is at least nine, and equality to the top algebra is a substantive restriction on the transformed density.",
+      "quantifiers": "The transformed bond algebra must be full at every allowed length for the single chosen local bond and site map.",
+      "scope_and_credit": "The three paper authors posed the existence question and proved the obstruction for their own square-zero family. Trureturing provides the positive witness.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "b8aaad9ec56031d4abc79ab0aaeda682808c33a1dd655c565e9c7e4969a1e664",
+  "repository": "lean4human/L4H-20261209-123536-2910-MaityOnSiteRemovalOfFragmentation",
+  "reviewer_operation": "site-review-gLdTuv9Lwh2jKqv_gk3WByvU8HJ_74jks_qnjtq-I3A",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The frozen manuscript and Lean target were checked against the original Outlook question, the spin-one open-chain setup, the on-site tensor conjugation and the bond algebra and sector definition. The witnesses and length quantifier, every ordered bond identity, the family and rank bounds on minimal sectors, and the transformed full-algebra conclusion are all anchored in the frozen text and Lean definitions. The two explicit exponential bounds give the uniform quantitative witness recorded in the Trureturing dossier. The original paper’s obstruction for its square-zero family and the subsequent classification question have distinct scopes.",
+  "source_digest": "26529020c7eff0a50cb78e406698d2a463aa8d3f4b9cb5386f46cd8ba8a50d56",
+  "target_id": "proposition"
+}
