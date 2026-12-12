@@ -24,6 +24,30 @@
           "value": "这一统一构造表明，自旋 1 强碎裂链的正交扇区结构可在保持各链长能谱的相似变换下完全消失。"
         }
       },
+      "review": {
+        "boundary_cases": "At length two there is one oriented bond and the target requires four orthogonal minimal sectors, rank at most four for every original sector, and full algebra on a nine-dimensional transformed space.",
+        "correspondence": {
+          "conclusion": "The original chain has the dossier’s explicit lower bound on orthogonal minimal sectors and upper bound on each sector rank. The transformed bond algebra is the full complex matrix algebra.",
+          "correspondence": "The target is a uniform quantitative witness to the authors’ affirmative existence alternative. The full-algebra conclusion expresses irreducibility for a finite-dimensional complex unital star algebra.",
+          "definitions": "Section Two fixes the open spin-one site space and adjacent bond embedding. Section Three, Equation Nineteen, specifies the unital complex star algebra and defines irreducible sectors through orthogonal reducing projections.",
+          "hypotheses": "The frozen target uses one fixed local bond, one fixed nonunitary site matrix with a two-sided inverse and the same standard adjoint at all open-chain lengths of at least two.",
+          "reviewer": "site-review-gLdTuv9Lwh2jKqv_gk3WByvU8HJ_74jks_qnjtq-I3A",
+          "scope": "The two numerical bounds and the uniform choice of witnesses are explicit in the Trureturing dossier. The paper’s separate classification question and its obstruction for its own square-zero family have their own distinct scope.",
+          "source_statement": "Section Five, first paragraph, page eleven, asks whether an on-site similarity can remove fragmentation altogether with full-space irreducibility of the transformed bond algebra."
+        },
+        "dependencies": "The correspondence uses Equation Two for the open embeddings, Section Two C for the conjugation convention, and Equation Nineteen with its following paragraph for the bond algebra and reducing sectors.",
+        "domains": "The local site is a three-dimensional complex space and the bond acts on its ordered tensor square. Natural chain lengths start at two, the chain is open, and both algebras use the fixed standard adjoint.",
+        "evidence": {
+          "audit_sha256": "a764012f2621a0942d98d4bd1978c26886f665ca1d24fa5b624f664f21436a1c",
+          "owner_pull_request": 1,
+          "proposal_sha256": "b8aaad9ec56031d4abc79ab0aaeda682808c33a1dd655c565e9c7e4969a1e664"
+        },
+        "nonvacuity": "The existential witnesses must work uniformly. Every selected sector projector is nonzero, and distinct indices give orthogonal ranges, so the lower bound counts actual sectors.",
+        "preparer": "site-publication-012acd826d641fa3ebf449b158b776ed226d164c",
+        "reviewer": "site-review-gLdTuv9Lwh2jKqv_gk3WByvU8HJ_74jks_qnjtq-I3A",
+        "source_sha256": "26529020c7eff0a50cb78e406698d2a463aa8d3f4b9cb5386f46cd8ba8a50d56",
+        "target_digest": "5678fb6fd225a83787291fb26fde77ec6f2518e4b5f0e2462fd1b52a0e7413d6"
+      },
       "source": {
         "authors": [
           "Somnath Maity",
@@ -36,7 +60,7 @@
         "revision": "012acd826d641fa3ebf449b158b776ed226d164c",
         "sha256": "26529020c7eff0a50cb78e406698d2a463aa8d3f4b9cb5386f46cd8ba8a50d56"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "5678fb6fd225a83787291fb26fde77ec6f2518e4b5f0e2462fd1b52a0e7413d6"
     }
   }
