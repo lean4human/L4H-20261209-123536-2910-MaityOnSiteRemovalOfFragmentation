@@ -16,10 +16,11 @@ private theorem maityGNonunitary : Gᴴ * G ≠ 1 := by
 
 theorem wishpool_solution : wishpool_target_prop := by
   refine ⟨h, G, GInv, g_inverse.1, g_inverse.2, maityGNonunitary, ?_⟩
-  intro L hL
-  obtain ⟨_, _, hBonds, hCard, _, hSectors, hRank, hFull, _⟩ := result hL
+  -- Introduce the transformed bond from the target's let before the length and its bound.
+  intro h' L hL
+  obtain ⟨_, _, hBonds, hCard, _, hSectors, hRank, hFull, _⟩ := result (L := L) hL
   obtain ⟨P, hOrthogonal⟩ := hSectors
-  let patterns := (Fintype.equivFinOfCardEq hCard).symm
+  let patterns : Fin (2 ^ L) ≃ (Fin L → Bool) := (Fintype.equivFinOfCardEq hCard).symm
   refine ⟨?_, ?_, ?_, ?_⟩
   · exact hBonds
   · refine ⟨fun i => (P (patterns i)).val, fun i => (P (patterns i)).property, ?_⟩
