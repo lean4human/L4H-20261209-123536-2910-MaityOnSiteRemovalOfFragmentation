@@ -19,6 +19,11 @@ proof of the negation. A helper at `Modules/Helpers/Bounds.lean` is imported as
 A verified negation of a written result flags a source conflict. No `sorry`,
 proof holes or new axioms may remain in a submitted proof.
 
+Lean4Human admits a single frozen closed proposition. Submit a proof or a
+disproof of that proposition. [Verification contract](https://github.com/the-omega-institute/lean4human/blob/dev/spec/template-contract.zh.md)
+
+Lean4Human 只准入一道冻结的闭合命题，接受它的证明或否证。 [验证契约](https://github.com/the-omega-institute/lean4human/blob/dev/spec/template-contract.zh.md)
+
 See the short [Mathesis contribution guide](https://github.com/the-omega-institute/mathesis/blob/develop/docs/CONTRIBUTE.md#prove-a-target-in-its-paper-repository)
 for the global task pool and the existing API alternative.
 Paper proof PRs need no NyxID API token or shared-request registration. Mathesis
